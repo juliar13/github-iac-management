@@ -1,0 +1,13 @@
+github_owner = "your-github-user-or-org"
+
+repositories = {
+  github-iac-management = {
+    description = "Manage GitHub repositories with Terraform."
+    topics      = ["terraform", "github", "iac"]
+  }
+
+  example-public-repository = {
+    description = "Example repository that opts in to public visibility."
+    visibility  = "public"
+  }
+}
